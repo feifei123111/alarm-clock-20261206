@@ -1,0 +1,11 @@
+Round 1 candidates (judged: one line, <=199 chars, an alarm clock's resignation letter to a snooze-hitter; must work as a real resignation — grievance, last day or handover — in the clock's own voice; conviction first, then comic timing, then originality, then economy):
+1. Effective immediately, I resign: five years of 6 a.m. alarms, 4,000 snoozes, and not once a thank-you — the snooze button can do my job now.
+   -> Has grievance and handover, but "effective immediately" plus a stat list reads like a form, and the clock's voice is flat.
+2. I hereby resign as your alarm clock, effective today: you have hit snooze 11,000 times, so consider this my two weeks' notice, served eleven thousand times over.
+   -> Clever notice joke, but repeats the same number twice and has no handover; the punchline is the arithmetic, not the clock.
+3. After nine years of being screamed at before sunrise, I resign — my last day is today, and the snooze button has agreed to take over, since it already does all the work.
+   -> PICKED. Grievance (screamed at before sunrise), last day (today), handover (the snooze button takes over) — all three resignation beats in one line, weary dead-serious clock voice, sting saved for the end. 169 characters.
+4. This is my resignation: I rang faithfully every morning at 6 a.m. and you thanked me by slamming me daily — my replacement is the sun, good luck.
+   -> Good voice and a funny replacement, but no last day, and "the sun" as replacement is a gag rather than a handover.
+5. Dear owner: I quit. Six years, 2,190 sunrises ruined by your snooze habit — my final shift ends tonight, and I leave the snooze button my entire pension.
+   -> Has all three beats, but "my entire pension" is a second joke competing with the handover, and the line runs long.
